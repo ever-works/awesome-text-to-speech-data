@@ -1,0 +1,27 @@
+name: "MartLLM"
+description: "Hosted model marketplace with an MCP server and 42 text-to-speech models from Cartesia, ByteDance and others, priced per 1,000 characters with a price quote before each call."
+source_url: "https://martllm.com/models?type=speech"
+category: "TTS APIs"
+tags:
+  - "api"
+  - "paid"
+  - "cloud"
+  - "multilingual"
+  - "streaming"
+featured: false
+icon_url: "https://icons.duckduckgo.com/ip3/martllm.com.ico"
+markdown: |-
+  ## Overview
+
+  MartLLM is a hosted model marketplace reached over the Model Context Protocol, with endpoints that are also OpenAI- and Anthropic-compatible. Its speech shelf is 42 models from providers such as Cartesia (Sonic 3), ByteDance (Seed Speech) and Canopy Labs (Orpheus), priced per 1,000 characters and listed alongside chat, image, video and music. A `quote` tool returns the price of one call before it runs, and the keyless public endpoint carries only `get_model`, `list_models` and `quote`, so listing and pricing need no account. Generation needs a Bearer API key.
+
+  ## Pricing
+
+  Paid. Billed per call with no free tier, only a one-off signup credit. Prices differ per offer: the same model is resold by several providers at different rates, and a failed request costs nothing.
+
+  ## Links
+
+  - Website: <https://martllm.com/models?type=speech>
+  - Docs: <https://martllm.com/docs/mcp>
+
+updated_at: "2026-12-25 03:40"
